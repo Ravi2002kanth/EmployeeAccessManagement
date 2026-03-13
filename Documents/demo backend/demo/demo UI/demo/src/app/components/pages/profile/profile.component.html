@@ -1,0 +1,16 @@
+<div class="profile-container" *ngIf="user">
+
+  <h2>User Profile</h2>
+
+  <div class="profile-card">
+
+    <p><strong>Username:</strong> {{ user.username }}</p>
+    <p><strong>Role:</strong> {{ user.role }}</p>
+
+  </div>
+
+</div>
+
+<div *ngIf="!user">
+  <p>You are not logged in.</p>
+</div>

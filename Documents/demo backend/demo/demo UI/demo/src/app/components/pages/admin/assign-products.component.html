@@ -1,0 +1,27 @@
+<div class="container">
+  <h2>Assign Product To User</h2>
+
+  <div class="form">
+
+    <label>Select User</label>
+    <select [(ngModel)]="selectedUser">
+      <option [ngValue]="null">-- Select User --</option>
+      <option *ngFor="let u of users" [ngValue]="u.id">
+        {{ u.username }}
+      </option>
+    </select>
+
+    <label>Select Product</label>
+    <select [(ngModel)]="selectedProduct">
+      <option [ngValue]="null">-- Select Product --</option>
+      <option *ngFor="let p of products" [ngValue]="p.id">
+        {{ p.name }}
+      </option>
+    </select>
+
+    <button (click)="assign()">Assign</button>
+
+    <p class="message">{{ message }}</p>
+
+  </div>
+</div>

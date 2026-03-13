@@ -1,0 +1,17 @@
+<div class="container">
+
+  <h2>My Products</h2>
+
+  <p *ngIf="loading">Loading...</p>
+  <p class="error" *ngIf="message">{{ message }}</p>
+
+  <div *ngIf="!loading && products.length === 0">
+    No products assigned.
+  </div>
+
+  <div class="card" *ngFor="let p of products">
+    <h3>{{ p.name }}</h3>
+    <p>Price: ₹{{ p.price }}</p>
+  </div>
+
+</div>

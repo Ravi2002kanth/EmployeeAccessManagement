@@ -1,0 +1,15 @@
+<div class="admin-layout" [class.dark]="isDark">
+
+  <div class="admin-header">
+    <h1>Admin Panel</h1>
+
+    <button class="theme-toggle" (click)="toggleTheme()">
+      {{ isDark ? '☀ Light Mode' : '🌙 Dark Mode' }}
+    </button>
+  </div>
+
+  <div class="admin-content">
+    <router-outlet></router-outlet>
+  </div>
+
+</div>

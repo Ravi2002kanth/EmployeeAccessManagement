@@ -1,0 +1,23 @@
+<nav class="navbar">
+
+  <div class="left">
+    <span class="logo">My App</span>
+  </div>
+
+  <div class="right" *ngIf="authService.user$ | async as user; else guest">
+
+    <span class="username">
+      Welcome, {{ user.username }}
+    </span>
+
+    <button (click)="goToProfile()">Profile</button>
+    <button (click)="logout()">Logout</button>
+
+  </div>
+
+  <ng-template #guest>
+    <button (click)="goToLogin()">Login</button>
+    <button (click)="goToRegister()">Register</button>
+  </ng-template>
+
+</nav>

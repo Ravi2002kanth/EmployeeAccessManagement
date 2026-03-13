@@ -1,0 +1,25 @@
+<div class="create-container">
+    <h2>Create New User</h2>
+    <form (ngSubmit)="createUser()" #userForm="ngForm">
+        <div class="form-group">
+            <label>Username</label>
+            <input type="text" [(ngModel)]="username" name="username" required/>
+        </div>
+        <div class="form-group">
+            <label>Password</label>
+            <input type="text" [(ngModel)]="password" name="password" required/>
+        </div>
+        <!-- <div class="form-group">
+            <label>Role</label>
+            <input type="text" [(ngModel)]="role" name="role" required/>
+        </div> -->
+        <button type="submit" [disabled]="userForm.invalid || loading">
+            {{loading?'Creating...':'Created User'}}
+        </button>
+    </form>
+    <div *ngIf="errorMessage" class="error">
+        {{errorMessage}}
+        </div>
+        <div *ngIf="successMessage" class="success">
+            {{successMessage}}</div>
+</div>

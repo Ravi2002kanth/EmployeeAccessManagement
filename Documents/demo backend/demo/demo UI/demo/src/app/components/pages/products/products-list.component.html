@@ -1,0 +1,26 @@
+<div class="container">
+
+  <div class="header">
+    <h2>All Products</h2>
+    <a routerLink="/admin/products/new" class="btn">
+      + Add Product
+    </a>
+  </div>
+
+  <p *ngIf="loading">Loading...</p>
+
+  <table *ngIf="!loading" class="table">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Price</th>
+    </tr>
+
+    <tr *ngFor="let p of products">
+      <td>{{ p.id }}</td>
+      <td>{{ p.name }}</td>
+      <td>₹{{ p.price }}</td>
+    </tr>
+  </table>
+
+</div>

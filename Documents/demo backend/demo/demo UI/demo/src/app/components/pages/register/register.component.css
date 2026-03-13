@@ -1,0 +1,90 @@
+/* Full page center layout */
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card container */
+form {
+  background: #ffffff;
+  padding: 35px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffffff;
+  position: absolute;
+  top: 60px;
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #2a5298;
+  outline: none;
+  box-shadow: 0 0 5px rgba(42, 82, 152, 0.4);
+}
+
+/* Button */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2a5298;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #1e3c72;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Message */
+p {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.error {
+  color: #d32f2f;
+  background: #fdecea;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.success {
+  color: #2e7d32;
+  background: #edf7ed;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+}

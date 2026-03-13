@@ -1,0 +1,53 @@
+.admin-layout {
+  margin-left: 240px;
+  padding: 30px;
+  min-height: 100vh;
+  background: #f1f5f9;
+  transition: all 0.3s ease;
+}
+
+.admin-layout.dark {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.admin-header h1 {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.admin-content {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.admin-layout.dark .admin-content {
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.theme-toggle {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #3b82f6;
+  color: white;
+  transition: 0.3s;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-2px);
+  background: #2563eb;
+}

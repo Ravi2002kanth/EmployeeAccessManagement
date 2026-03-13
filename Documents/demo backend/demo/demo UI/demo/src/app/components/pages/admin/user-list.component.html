@@ -1,0 +1,36 @@
+<div class="user-container">
+<h2>User Management</h2>
+<!-- CREATE USER FORM -->
+<div class="create-user">
+<input type="text" placeholder="Username" [(ngModel)]="username"/>
+<input type="password" placeholder="Password" [(ngModel)]="password"/>
+
+<button (click)="createUser()">
+
+      Create User
+</button>
+</div>
+<!-- USERS TABLE -->
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Username</th>
+<th>Role</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr *ngFor="let user of users">
+<td>{{user.id}}</td>
+<td>{{user.username}}</td>
+<td>{{user.role}}</td>
+<td>
+  <button class="update-btn" (click)="updateUsername(user)">Update</button>
+<button class="delete-btn"(click)="deleteUser(user.id)">Delete</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+ 

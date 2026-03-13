@@ -1,0 +1,19 @@
+<div class="container">
+
+  <h2>Create Product</h2>
+
+  <div class="form">
+    <label>Name</label>
+    <input [(ngModel)]="name" type="text" />
+
+    <label>Price</label>
+    <input [(ngModel)]="price" type="number" />
+
+    <button (click)="createProduct()" [disabled]="loading">
+      {{ loading ? 'Creating...' : 'Create Product' }}
+    </button>
+
+    <p class="error" *ngIf="message">{{ message }}</p>
+  </div>
+
+</div>

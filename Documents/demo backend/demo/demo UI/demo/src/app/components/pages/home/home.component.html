@@ -1,0 +1,15 @@
+<div class="home-container">
+
+  <h1>Welcome to Secure Dashboard</h1>
+
+  <div *ngIf="!user" class="card">
+    <p>Please login to access your dashboard.</p>
+  </div>
+
+  <div *ngIf="user" class="card">
+    <h3>User Details</h3>
+    <p><strong>Username:</strong> {{ user.username }}</p>
+    <p><strong>Role:</strong> {{ user.role }}</p>
+  </div>
+
+</div>

@@ -1,0 +1,31 @@
+.sidebar {
+  position: fixed;
+  top: 60px;
+  left: 0;
+  width: 240px;
+  height: calc(100vh - 60px);
+  background: linear-gradient(180deg, #1e293b, #0f172a);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #cbd5e1;
+  padding: 12px 16px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.sidebar a:hover {
+  background: rgba(255,255,255,0.08);
+  transform: translateX(4px);
+}
+
+.sidebar a.active {
+  background: #3b82f6;
+  color: white;
+}

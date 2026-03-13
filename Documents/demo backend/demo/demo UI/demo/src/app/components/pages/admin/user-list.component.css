@@ -1,0 +1,91 @@
+.user-container{
+
+  padding:20px;
+
+}
+
+.create-user{
+
+  display:flex;
+
+  gap:10px;
+
+  margin-bottom:20px;
+
+}
+
+.create-user input,
+
+.create-user select{
+
+  padding:8px;
+
+}
+
+.create-user button{
+
+  background:#2a5298;
+
+  color:white;
+
+  border:none;
+
+  padding:8px 12px;
+
+  cursor:pointer;
+
+}
+
+table{
+
+  width:100%;
+
+  border-collapse:collapse;
+
+}
+
+th{
+
+  background:#2a5298;
+
+  color:white;
+
+  padding:10px;
+
+}
+
+td{
+
+  padding:10px;
+
+  border-bottom:1px solid #ddd;
+
+}
+
+.delete-btn{
+
+  background:red;
+
+  color:white;
+
+  border:none;
+
+  padding:6px 10px;
+
+}
+.update-btn{
+
+  background:red;
+
+  color:white;
+
+  border:none;
+
+  padding:6px 10px;
+  margin: auto;
+
+}
+ 
+.errorMessage{
+  background-color: red;
+}
